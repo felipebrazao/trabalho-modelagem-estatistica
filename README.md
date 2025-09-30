@@ -20,6 +20,7 @@ Dashboard interativo desenvolvido com Streamlit para análise completa do desemp
 3. **📊 Comparações**: Comparações entre grupos e atividades
 4. **🤖 Modelo Preditivo**: Performance do modelo e simulador de GPA
 5. **📋 Insights**: Recomendações práticas e validação estatística
+6. **🔬 Qualidade & Diagnósticos**: Análise completa de pressupostos e intervalos de confiança
 
 ## 🚀 Como Executar
 
@@ -56,6 +57,13 @@ O dashboard será aberto automaticamente no seu navegador em `http://localhost:8
 ```
 
 ## 📊 Sobre os Dados
+
+### Qualidade dos Dados
+
+- **Completude**: 100% dos dados (sem valores ausentes)
+- **Tamanho da amostra**: 2,392 observações
+- **Variáveis**: 15 características por estudante
+- **Período**: Dataset completo validado estatisticamente
 
 ### Variáveis do Dataset
 
@@ -142,6 +150,42 @@ O dashboard inclui um simulador interativo que permite:
 - **Plotly**: Visualizações interativas
 - **Scikit-learn**: Machine Learning (Regressão Linear)
 - **SciPy**: Testes estatísticos
+- **Statsmodels**: Análise de regressão avançada e diagnósticos
+
+## 🎓 Validação Estatística Completa
+
+### Pressupostos da Regressão Validados
+
+✅ **Normalidade dos Resíduos**
+- Teste de Shapiro-Wilk
+- Teste de Kolmogorov-Smirnov
+- Q-Q Plot
+- Análise de assimetria e curtose
+
+✅ **Homocedasticidade**
+- Teste de Breusch-Pagan
+- Scale-Location Plot
+- Análise de variância por quartis
+
+✅ **Independência dos Resíduos**
+- Teste de Durbin-Watson
+- Gráfico de sequência dos resíduos
+
+✅ **Ausência de Multicolinearidade**
+- VIF (Variance Inflation Factor) para todas as variáveis
+- Todas as variáveis com VIF < 5 (excelente)
+
+### Intervalos de Confiança (IC 95%)
+
+- **Coeficientes de Regressão**: IC para todos os coeficientes do modelo
+- **Médias de Grupos**: IC para GPA médio por gênero, tutoria, educação parental
+- **Previsões**: Intervalos de confiança para estimativas do modelo
+
+### Análise de Outliers e Pontos Influentes
+
+- Distância de Cook para identificar observações influentes
+- Análise de Leverage (alavancagem)
+- Resíduos padronizados para detecção de outliers
 
 ## 📝 Licença
 
